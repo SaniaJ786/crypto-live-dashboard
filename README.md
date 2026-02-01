@@ -23,7 +23,8 @@ I built a real-time system that:
 - Live price tracking  
 - Trend & signal indicators  
 - Automated refresh  
-- Clean KPIs  
+- Clean KPIs
 
 ## Screenshots
-(Add Power BI images here)
+- <img width="610" height="340" alt="BTC ETC TREND DASHBOARD 1" src="https://github.com/user-attachments/assets/b91c7a2e-c2a4-4fdf-8713-abc028fa749e" />
+- <img width="611" height="343" alt="BTC ETC TREND DASHBOARD 2" src="https://github.com/user-attachments/assets/1b09d498-319e-40b1-9519-17ee47009b61" /> 
